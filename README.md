@@ -133,13 +133,6 @@ Representative screenshots are available in the [`screenshots/`](screenshots/) f
 
 ---
 
-## Suggested LinkedIn / CV Project Description
-
-**Enterprise Endpoint Security Policy Engineering – ManageEngine Endpoint Central**  
-Designed and documented a multilayer endpoint security implementation using ManageEngine Endpoint Central, covering Windows and Linux agent onboarding, asset inventory, malware and ransomware simulation testing, patch management, USB/device restrictions, browser hardening, BitLocker visibility, email alerting, remote endpoint operations, and executive reporting. Produced recruiter-ready documentation showing how endpoint controls support operational resilience, risk reduction, and security governance across enterprise and SME environments.
-
----
-
 ## Disclaimer
 
 This project was completed in a controlled virtual lab environment for professional development and portfolio demonstration. Any screenshots, hostnames, or email details should be reviewed and redacted before publishing publicly if they reveal sensitive information.
