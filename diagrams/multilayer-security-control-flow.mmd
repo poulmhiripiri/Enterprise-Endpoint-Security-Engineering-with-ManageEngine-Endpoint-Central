@@ -1,0 +1,17 @@
+flowchart TD
+    A[Endpoint Enrolment] --> B[Asset Inventory]
+    B --> C[Security Baseline]
+    C --> D[Malware Protection]
+    C --> E[Patch Management]
+    C --> F[Device Control]
+    C --> G[Browser Security]
+    C --> H[BitLocker Visibility]
+    D --> I[Alerts]
+    E --> I
+    F --> I
+    G --> I
+    H --> I
+    I --> J[Operational Response]
+    J --> K[Reports]
+    K --> L[Governance / Risk Review]
+    L --> C

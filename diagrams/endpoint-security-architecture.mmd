@@ -1,0 +1,26 @@
+flowchart LR
+    Admin[Endpoint / Security Administrator]
+    Portal[ManageEngine Endpoint Central Cloud]
+    Win[Windows Endpoint]
+    Linux[Linux Endpoint / Kali]
+    Alerts[Email Alerts]
+    Reports[Executive & Technical Reports]
+
+    Admin --> Portal
+    Portal --> Win
+    Portal --> Linux
+    Portal --> Inventory[Inventory & Asset Visibility]
+    Portal --> Malware[Malware / Ransomware Protection]
+    Portal --> Patch[Patch Management]
+    Portal --> Device[Device Control / USB Restriction]
+    Portal --> Browser[Browser Security]
+    Portal --> BitLocker[BitLocker Visibility]
+    Portal --> Remote[Remote Endpoint Operations]
+
+    Malware --> Alerts
+    Inventory --> Alerts
+    Patch --> Reports
+    Device --> Reports
+    Browser --> Reports
+    BitLocker --> Reports
+    Remote --> Reports
